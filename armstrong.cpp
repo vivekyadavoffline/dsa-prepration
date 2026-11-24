@@ -13,7 +13,7 @@ bool isArmstrong(int n)
     return copyN == sumOfCube;
 }
 int main()
-{
+{                
     int n = 153;
     if (isArmstrong(n))
     {
