@@ -1,17 +1,13 @@
- int i = nums.size() - 2;
+#include<iostream>
+using namespace std;
+int fibonacci(int n ){
+    if(n ==0){
+        return 0;
+    }
 
-        while (i >= 0 && nums[i] >= nums[i + 1]) {
-            i--;
-        }
-
-        if (i >= 0) {
-            int j = nums.size() - 1;
-
-            while (nums[j] <= nums[i]) {
-                j--;
-            }
-
-            swap(nums[i], nums[j]);
-        }
-
-        reverse(nums.begin() + i + 1, nums.end());
+    return fibonacci(n-1)+fibonacci(n-2);
+}
+int main(){
+    fibonacci(6);
+    return 0 ;
+}
