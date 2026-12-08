@@ -24,7 +24,7 @@ int binarySearch(int arr[], int tar, int st, int end) {
     else {
         return binarySearch(arr, tar, st, mid - 1);
     }
-}
+}                                                                      
 
 int main() {
 
