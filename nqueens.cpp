@@ -49,7 +49,7 @@ public:
 
 int main() {
     Solution obj;
-    int n = 4;
+    int n = 20;
 
     vector<vector<string>> result = obj.solveNQueens(n);
 
