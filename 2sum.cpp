@@ -5,7 +5,7 @@
 using namespace std;
 
 class Solution {
-public:
+public://map
     vector<int> twoSum(vector<int>& arr, int tar) {
 
         unordered_map<int, int> m;
