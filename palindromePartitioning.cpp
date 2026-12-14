@@ -41,7 +41,7 @@ vector<vector<string>> partition(string s) {
     return ans;
 }
 
-int main() {
+int main() {//
     string s;
     cin >> s;
 
