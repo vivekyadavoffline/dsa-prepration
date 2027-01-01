@@ -13,7 +13,7 @@ void selectionSort(vector<int> &arr)
             {
                 smallestIndex = j;
             }
-        }
+        }//
 
         swap(arr[i], arr[smallestIndex]);
     }
